@@ -1,0 +1,13 @@
+# Minimal requirements
+# Tested with: torch 2.11, transformers 5.8, datasets 4.8.
+
+torch>=2.0.0
+transformers>=4.30.0
+datasets>=2.14.0
+huggingface_hub>=0.14.0
+numpy>=1.24.0
+bitsandbytes>=0.41.0     # 8-bit optimizer states
+sentencepiece>=0.1.99    # LLaMA tokenizer
+wandb>=0.19.5
+loguru>=0.7.0
+tqdm>=4.65.0
